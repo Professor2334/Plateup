@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Plateup
 
-## Getting Started
+AI meal planning for Nigerian households.
 
-First, run the development server:
+Plateup helps a home plan meals for the week based on budget, pantry items, household size, meal frequency, and goals. It then turns that plan into a clear shopping list.
+
+Designed and built solo by Kanyinsola Sanni, Product Designer and Design Engineer based in Lagos, Nigeria.
+
+**Case study:** https://www.kanyinsolaosanni.cv/case-studies/plateup
+**Portfolio:** https://www.kanyinsolaosanni.cv
+
+## The problem
+
+Meal planning in many Nigerian homes is done from memory. Food prices change, pantry items finish, and the same meals repeat. A plan that ignores budget and what is already at home does not survive the week.
+
+## What Plateup does
+
+- Builds a weekly meal plan from budget, pantry, household size, meal frequency, and goals
+- Gives each household a different plan from the same starting point
+- Turns the plan into a shopping list
+- Includes auth, admin, and API routes for the product backend
+
+## My role
+
+Solo product designer and builder. UX research, product strategy, UI and design system, AI prompt engineering, frontend development, and testing.
+
+Plateup has 100+ users.
+
+## Tech stack
+
+- Next.js
+- React
+- TypeScript
+- TailwindCSS
+- Supabase / PostgreSQL
+
+## Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project docs
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Market research and product requirement documents are included in this repository.
